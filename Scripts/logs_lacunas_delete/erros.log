@@ -3380,3 +3380,38 @@
 2026-11-25 18:03:18      if not sum(v.item() for v in optimizer_state["found_inf_per_device"].values()):
 2026-11-25 18:03:18                 ~~~~~~^^
 2026-11-25 18:03:18  KeyboardInterrupt
+
+===== execução 2026-11-30 12:09:16 (orquestrador_vit.py) =====
+2026-11-30 12:09:19  [pulando] 0 configs sem reshape em disco (gerar no MATLAB antes):
+2026-11-30 12:09:24  C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\functions_vit.py:828: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+2026-11-30 12:09:24    agendador.step()
+2026-11-30 12:10:08  C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\functions_vit.py:828: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+2026-11-30 12:10:08    agendador.step()
+2026-11-30 12:10:29  Traceback (most recent call last):
+2026-11-30 12:10:29    File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\orquestrador_lacunas_delete.py", line 122, in <module>
+2026-11-30 12:10:29      orq_vit.rodar_todos_datasets([dataset], modelo, orq_vit.MODELOS[modelo], **kwargs)
+2026-11-30 12:10:29      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30 12:10:29    File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\orquestrador_vit.py", line 158, in rodar_todos_datasets
+2026-11-30 12:10:29      resumo = rodar_vit(
+2026-11-30 12:10:29          BASE_DIR / nome_dataset, modelo, COMBINACOES_BASE, COMBINACOES_ABLACAO,
+2026-11-30 12:10:29          pasta_saida=PASTA_SAIDA, **hiperparametros, **kwargs,
+2026-11-30 12:10:29      )
+2026-11-30 12:10:29    File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\vit.py", line 27, in rodar_vit
+2026-11-30 12:10:29      resumo_combinacoes = rodar_dataset(source, combinacoes_base, modelo, pasta_saida=pasta_saida, **kwargs)
+2026-11-30 12:10:29    File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\functions_vit.py", line 1026, in rodar_dataset
+2026-11-30 12:10:29      resultado = treinar_e_avaliar_fold(
+2026-11-30 12:10:29          X_treino, y_treino, X_val, y_val, X_teste, y_teste, ids_teste,
+2026-11-30 12:10:29          n_canais, n_classes, modelo, batch_size=batch_size, n_epocas=n_epocas, lr=lr,
+2026-11-30 12:10:29      )
+2026-11-30 12:10:29    File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\functions_vit.py", line 826, in treinar_e_avaliar_fold
+2026-11-30 12:10:29      scaler.step(otimizador)
+2026-11-30 12:10:29      ~~~~~~~~~~~^^^^^^^^^^^^
+2026-11-30 12:10:29    File "C:\Users\Felipinho Mil Grau\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\amp\grad_scaler.py", line 478, in step
+2026-11-30 12:10:29      retval = self._maybe_opt_step(optimizer, optimizer_state, *args, **kwargs)
+2026-11-30 12:10:29    File "C:\Users\Felipinho Mil Grau\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\amp\grad_scaler.py", line 371, in _maybe_opt_step
+2026-11-30 12:10:29      if not sum(v.item() for v in optimizer_state["found_inf_per_device"].values()):
+2026-11-30 12:10:29             ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30 12:10:29    File "C:\Users\Felipinho Mil Grau\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\amp\grad_scaler.py", line 371, in <genexpr>
+2026-11-30 12:10:29      if not sum(v.item() for v in optimizer_state["found_inf_per_device"].values()):
+2026-11-30 12:10:29                 ~~~~~~^^
+2026-11-30 12:10:29  KeyboardInterrupt

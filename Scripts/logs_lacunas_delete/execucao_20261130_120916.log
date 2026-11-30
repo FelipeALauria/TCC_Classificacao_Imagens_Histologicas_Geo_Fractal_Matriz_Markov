@@ -1,0 +1,186 @@
+[log] console em C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\logs_lacunas_delete\execucao_20261130_120916.log | erros em C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\logs_lacunas_delete\erros.log
+
+[lacunas] 417 configs a rodar:
+  vit_b16   LG          maxL15  Q=[32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   UCSB        maxL15  Q=[32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   NHL         maxL15  Q=[32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   CR-SameRes  maxL15  Q=[64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   DIS         maxL15  Q=[64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   LA          maxL15  Q=[64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   CR-SameRes  maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   DIS         maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   LA          maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   LG          maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   UCSB        maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   NHL         maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   CR-SameRes  maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   DIS         maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   LA          maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   LG          maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   UCSB        maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   NHL         maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   CR-SameRes  maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   DIS         maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   LA          maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   LG          maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   UCSB        maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  vit_b16   NHL         maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   CR-SameRes  maxL15  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   DIS         maxL15  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   LA          maxL15  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   LG          maxL15  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   UCSB        maxL15  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   NHL         maxL15  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   CR-SameRes  maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   DIS         maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   LA          maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   LG          maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   UCSB        maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   NHL         maxL25  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   CR-SameRes  maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   DIS         maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   LA          maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   LG          maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   UCSB        maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   NHL         maxL41  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   CR-SameRes  maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   DIS         maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   LA          maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   LG          maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   UCSB        maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+  coatnet   NHL         maxL65  Q=[8, 16, 32, 64, 1024, 2048, 4096, 8192, 16384]
+
+[pulando] 0 configs sem reshape em disco (gerar no MATLAB antes):
+
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[1/417] vit_b16 | LG | maxL15 | Q32
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+============================================================
+Dataset: LG | modelo: vit_b16
+============================================================
+  Combinações válidas: ['img_original', 'recplot', 'mtf', 'gasf', 'gadf']
+  MTF_size descoberto automaticamente pra size_maxL=maxL15: MTF_Q32_N35
+  Classes: ['1', '2'] (2)
+  Universo fixo: 265 imagens | splits em C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\CNN\METRICAS\LG\splits_kfold_LG_Q32_maxL15.json (5 folds)
+  Imagens carregadas nessa rodada (após filtrar pro universo fixo): 265
+  Distribuição por classe (rótulo 0..N-1): [150 115]
+
+  --------------------------------------------------
+  Combinação: img_original
+  --------------------------------------------------
+
+    -- Fold 1/5 -- já processado, pulando (resume) --
+
+    -- Fold 2/5 -- já processado, pulando (resume) --
+
+    -- Fold 3/5 -- já processado, pulando (resume) --
+
+    -- Fold 4/5 -- já processado, pulando (resume) --
+
+    -- Fold 5/5 -- já processado, pulando (resume) --
+
+  Média ± desvio padrão (img_original, 5 folds):
+    acuracia: 0.9962 ± 0.0075
+    precisao: 0.9917 ± 0.0167
+    recall: 1.0000 ± 0.0000
+    f1: 0.9957 ± 0.0085
+    auc: 0.9997 ± 0.0006
+
+  --------------------------------------------------
+  Combinação: recplot
+  --------------------------------------------------
+
+    -- Fold 1/5 -- já processado, pulando (resume) --
+
+    -- Fold 2/5 -- já processado, pulando (resume) --
+
+    -- Fold 3/5 -- já processado, pulando (resume) --
+
+    -- Fold 4/5 -- já processado, pulando (resume) --
+
+    -- Fold 5/5 -- já processado, pulando (resume) --
+
+  Média ± desvio padrão (recplot, 5 folds):
+    acuracia: 0.9132 ± 0.0307
+    precisao: 0.8841 ± 0.0642
+    recall: 0.9304 ± 0.0443
+    f1: 0.9040 ± 0.0299
+    auc: 0.9701 ± 0.0167
+
+  --------------------------------------------------
+  Combinação: mtf
+  --------------------------------------------------
+
+    -- Fold 1/5 -- já processado, pulando (resume) --
+
+    -- Fold 2/5 -- já processado, pulando (resume) --
+
+    -- Fold 3/5 -- já processado, pulando (resume) --
+
+    -- Fold 4/5 --
+C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\functions_vit.py:828: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  agendador.step()
+      Época 1/20 - loss treino: 1.0439 | loss val: 0.7151 | acurácia val: 0.5938  *
+      Época 2/20 - loss treino: 0.6603 | loss val: 0.8390 | acurácia val: 0.5000
+      Época 3/20 - loss treino: 0.5729 | loss val: 0.7667 | acurácia val: 0.4062
+      Época 4/20 - loss treino: 0.4817 | loss val: 0.8954 | acurácia val: 0.5312
+      Época 5/20 - loss treino: 0.4763 | loss val: 0.6928 | acurácia val: 0.6875  *
+      Época 6/20 - loss treino: 0.4447 | loss val: 0.8932 | acurácia val: 0.6250
+      Época 7/20 - loss treino: 0.4777 | loss val: 0.6166 | acurácia val: 0.7500  *
+      Época 8/20 - loss treino: 0.3781 | loss val: 1.0075 | acurácia val: 0.6250
+      Época 9/20 - loss treino: 0.3369 | loss val: 1.2459 | acurácia val: 0.5625
+      Época 10/20 - loss treino: 0.3301 | loss val: 0.8672 | acurácia val: 0.5625
+      Época 11/20 - loss treino: 0.3029 | loss val: 1.2734 | acurácia val: 0.5625
+      Época 12/20 - loss treino: 0.2715 | loss val: 1.1976 | acurácia val: 0.6250
+      Época 13/20 - loss treino: 0.2411 | loss val: 1.5548 | acurácia val: 0.5938
+      Época 14/20 - loss treino: 0.2060 | loss val: 1.4980 | acurácia val: 0.5625
+      Época 15/20 - loss treino: 0.2459 | loss val: 1.6564 | acurácia val: 0.5938
+      Época 16/20 - loss treino: 0.1945 | loss val: 1.7041 | acurácia val: 0.5312
+      Época 17/20 - loss treino: 0.1793 | loss val: 1.7446 | acurácia val: 0.5625
+      Época 18/20 - loss treino: 0.1786 | loss val: 1.7438 | acurácia val: 0.5625
+      Época 19/20 - loss treino: 0.1752 | loss val: 1.7576 | acurácia val: 0.5625
+      Época 20/20 - loss treino: 0.1724 | loss val: 1.7595 | acurácia val: 0.5625
+      Teste com a melhor época: 7 (loss val 0.6166)
+    Fold 4: acc=0.7547 f1=0.7111 auc=0.7833 | tempo=00:00:46
+
+    -- Fold 5/5 --
+C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\functions_vit.py:828: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  agendador.step()
+      Época 1/20 - loss treino: 0.7678 | loss val: 0.5516 | acurácia val: 0.7188  *
+      Época 2/20 - loss treino: 0.6594 | loss val: 0.5482 | acurácia val: 0.7188  *
+      Época 3/20 - loss treino: 0.6293 | loss val: 0.5856 | acurácia val: 0.7188
+      Época 4/20 - loss treino: 0.6087 | loss val: 0.4811 | acurácia val: 0.7500  *
+      Época 5/20 - loss treino: 0.4683 | loss val: 0.3799 | acurácia val: 0.8750  *
+      Época 6/20 - loss treino: 0.4405 | loss val: 0.4167 | acurácia val: 0.8438
+      Época 7/20 - loss treino: 0.3910 | loss val: 0.4115 | acurácia val: 0.9062
+      Época 8/20 - loss treino: 0.3805 | loss val: 0.3849 | acurácia val: 0.8438
+      Época 9/20 - loss treino: 0.3734 | loss val: 0.4040 | acurácia val: 0.8438
+Traceback (most recent call last):
+  File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\orquestrador_lacunas_delete.py", line 122, in <module>
+    orq_vit.rodar_todos_datasets([dataset], modelo, orq_vit.MODELOS[modelo], **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\orquestrador_vit.py", line 158, in rodar_todos_datasets
+    resumo = rodar_vit(
+        BASE_DIR / nome_dataset, modelo, COMBINACOES_BASE, COMBINACOES_ABLACAO,
+        pasta_saida=PASTA_SAIDA, **hiperparametros, **kwargs,
+    )
+  File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\vit.py", line 27, in rodar_vit
+    resumo_combinacoes = rodar_dataset(source, combinacoes_base, modelo, pasta_saida=pasta_saida, **kwargs)
+  File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\functions_vit.py", line 1026, in rodar_dataset
+    resultado = treinar_e_avaliar_fold(
+        X_treino, y_treino, X_val, y_val, X_teste, y_teste, ids_teste,
+        n_canais, n_classes, modelo, batch_size=batch_size, n_epocas=n_epocas, lr=lr,
+    )
+  File "C:\Users\Felipinho Mil Grau\Desktop\TCC\TCC_Classificacao_Imagens_Histologicas_Geo_Fractal_Matriz_Markov\Scripts\VisiumTransformers\functions_vit.py", line 826, in treinar_e_avaliar_fold
+    scaler.step(otimizador)
+    ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Felipinho Mil Grau\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\amp\grad_scaler.py", line 478, in step
+    retval = self._maybe_opt_step(optimizer, optimizer_state, *args, **kwargs)
+  File "C:\Users\Felipinho Mil Grau\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\amp\grad_scaler.py", line 371, in _maybe_opt_step
+    if not sum(v.item() for v in optimizer_state["found_inf_per_device"].values()):
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Felipinho Mil Grau\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\amp\grad_scaler.py", line 371, in <genexpr>
+    if not sum(v.item() for v in optimizer_state["found_inf_per_device"].values()):
+               ~~~~~~^^
+KeyboardInterrupt
